@@ -1,0 +1,22 @@
+# Node.js Dependencies for Hospital Management System
+# Generated from package.json
+
+# Core Dependencies
+bcryptjs==2.4.3
+cors==2.8.5
+dotenv==16.0.3
+express==4.18.2
+express-rate-limit==7.5.0
+helmet==8.1.0
+jsonwebtoken==9.0.1
+morgan==1.10.0
+mysql2==3.14.0
+sequelize==6.37.7
+socket.io==4.8.1
+ws==8.18.1
+
+# Development Dependencies
+nodemon==3.1.0
+
+# Node.js Version Requirement
+# Node.js >= 16.0.0 required
